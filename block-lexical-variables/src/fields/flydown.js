@@ -139,10 +139,10 @@ Flydown.prototype.showAt = function(xmlList, x, y) {
 
 /**
  * Compute width and height of Flydown.  Position button under each block.
- * Overrides the reflow method of flyout
+ * Overrides the reflowInternal_ method of flyout
  * For RTL: Lay out the blocks right-aligned.
  */
-Flydown.prototype.reflow = function() {
+Flydown.prototype.reflowInternal_ = function() {
   this.workspace_.scale = this.targetWorkspace.scale;
   const scale = this.workspace_.scale;
   let flydownWidth = 0;
